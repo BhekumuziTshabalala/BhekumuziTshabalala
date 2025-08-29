@@ -1,5 +1,5 @@
 # 💫 About Me:
-As a proud alumnus of WeThinkCode_, I'm passionately honing my technical skills with a focus on Java, Python, and React. I thrive on the challenges of software development and the joy of problem-solving through code. Outside the realm of coding, you'll find me immersed in the soulful rhythms of neo-soul music.<br>
+Yah thats me.<br>
 
 
 ## 🌐 Socials:
